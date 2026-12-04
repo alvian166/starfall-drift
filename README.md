@@ -1,3 +1,9 @@
+# starfall-drift
+
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/alvian166/starfall-drift/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/alvian166/starfall-drift/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 # Starfall Drift
 
 An original 2D space exploration game that plays offline in a desktop browser. You pilot the survey ship *Kestrel* through the Vesper Reach, a procedurally generated sector of fourteen uncharted worlds. Five Starfall Artifacts are hidden among them. Scan worlds to learn what they hold, land to harvest fuel crystals, recover archive data and secure artifacts — and bring all five home to Aegis Station before your fuel runs dry or the sector's storms and hard landings tear the hull apart.
