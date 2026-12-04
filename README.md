@@ -27,9 +27,10 @@ Win by collecting all 5 artifacts and docking at Aegis Station. Run out of fuel 
 
 ## Layout
 
-- `game/` — the game itself: `index.html`, `style.css`, `game.js` (plain static files)
+- `game/` — the game itself: `index.html`, `style.css`, and the scripts under `game/src/` (plain static files, loaded in order by `index.html`)
+- `game/src/` — one file per job: `utils.js` (seeded PRNG and math helpers), `audio.js` (the WebAudio synth), `world.js` (sector and planet generation), `state.js` (the shared game state and run resets), `input.js` (keyboard and mouse), `particles.js` (exhaust and discovery bursts), `ship.js` (flight physics, fuel and hull), `scan.js` (scanning, landing and discovery outcomes), `render.js` (canvas drawing of the sector, planets, beacon and ship), `hud.js` (HUD bars, sector map, discovery log and prompts), `screens.js` (title, landed, paused and end screens), `main.js` (the game loop and the screenshot states)
 - `main.ts` — the hand-in program: copies `game/` and `screenshots/` to the output directory and writes `dossier.json` via `vendor/makefun-game.ts`
-- `screenshots/` — four renders of the game (title, exploration, scanning, victory), reproducible via `shots.json` and the game's `?shot=` states
+- `screenshots/` — four renders of the game (exploration, scanning, landing, victory), reproducible via `shots.json` and the game's `?shot=` states
 - `serve.ts` — a tiny local server for play-testing
 
 Every sector is generated from a seed (`?seed=` in the URL), so the same seed always hides the artifacts in the same worlds — challenge a friend to beat your time on your Reach.
