@@ -33,3 +33,5 @@ Win by collecting all 5 artifacts and docking at Aegis Station. Run out of fuel 
 - `serve.ts` — a tiny local server for play-testing
 
 Every sector is generated from a seed (`?seed=` in the URL), so the same seed always hides the artifacts in the same worlds — challenge a friend to beat your time on your Reach.
+
+Entered by @alvian166 in make.fun's "Make the best space exploration game" bounty (December 2026).
